@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>SDD - Home</title>
+		<link rel="stylesheet" href="assets/css/styles.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-grid">
+				<a class="brand" href="index.html">Sistema de Design</a>
+				<button class="btn btn--ghost nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
+					<span class="hamburger" aria-hidden="true"></span>
+				</button>
+				<nav id="main-nav" class="nav">
+					<ul class="nav-list">
+						<li><a href="index.html">Início</a></li>
+						<li class="has-submenu">
+							<button class="sub-toggle" aria-expanded="false">Projetos ▾</button>
+							<ul class="submenu">
+								<li><a href="projeto.html">Galeria</a></li>
+								<li><a href="#">Destaques</a></li>
+							</ul>
+						</li>
+						<li><a href="cadastro.html">Cadastro</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main class="container">
+			<section class="hero">
+				<h1 class="display-1">Sistema de Design </h1>
+				<p class="lead">Um Sistema de Design é um conjunto de padrões, diretrizes e componentes reutilizáveis que garantem consistência visual e funcional em produtos digitais de uma organização. Ele funciona como uma linguagem unificada e uma base de trabalho comum para designers e desenvolvedores, incluindo guias de estilo, bibliotecas de componentes, regras de design, e documentação. O objetivo é otimizar o design, acelerar o desenvolvimento, facilitar a colaboração e manter a qualidade e a identidade da marca em escala.</p>
+				<div class="row">
+					<div class="col-12 col-8@md">
+						<div class="card">
+							<h2>Projetos recentes</h2>
+							<p>Uma grade responsiva de cartões que demonstra o grid e o sistema de espaçamento.</p>
+						</div>
+					</div>
+					<div class="col-12 col-4@md">
+						<div class="alert alert--info" role="status">Esta é uma demo — utilize o menu para explorar.</div>
+						<button class="btn" id="open-demo-modal">Abrir modal</button>
+					</div>
+				</div>
+			</section>
+
+			<section class="projects">
+				<div class="row grid-gap">
+					<article class="col-12 col-6@sm col-4@md">
+						<div class="card project-card">
+							<div class="card-media" style="background-image:linear-gradient(var(--accent-1),var(--accent-2));height:120px;border-radius:8px 8px 0 0"></div>
+							<div class="card-body">
+								<h3>Projeto A <span class="badge">JS</span></h3>
+								<p class="muted">Pequena descrição do projeto</p>
+								<div class="card-actions">
+									<button class="btn">Ver</button>
+									<button class="btn btn--ghost">Editar</button>
+								</div>
+							</div>
+						</div>
+					</article>
+
+					<article class="col-12 col-6@sm col-4@md">
+						<div class="card project-card">
+							<div class="card-media" style="background:#e7f4ff;height:120px;border-radius:8px 8px 0 0"></div>
+							<div class="card-body">
+								<h3>Projeto B <span class="tag">Frontend</span></h3>
+								<p class="muted">Pequena descrição do projeto</p>
+								<div class="card-actions">
+									<button class="btn">Ver</button>
+								</div>
+							</div>
+						</div>
+					</article>
+
+					<article class="col-12 col-6@sm col-4@md">
+						<div class="card project-card">
+							<div class="card-media" style="background:#fff0f0;height:120px;border-radius:8px 8px 0 0"></div>
+							<div class="card-body">
+								<h3>Projeto C <span class="badge badge--accent">API</span></h3>
+								<p class="muted">Pequena descrição do projeto</p>
+								<div class="card-actions">
+									<button class="btn">Ver</button>
+								</div>
+							</div>
+						</div>
+					</article>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer container">
+			<p>&copy; 2025 Sistema de Design</p>
+		</footer>
+
+		<!-- Modal -->
+		<div id="demo-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+			<div class="modal-panel">
+				<button class="modal-close" aria-label="Fechar">✕</button>
+				<h2>Modal de demonstração</h2>
+				<p>Este modal demonstra os estilos de componentes e acessibilidade básica.</p>
+			</div>
+		</div>
+
+		<script src="assets/js/scripts.js" defer></script>
+	</body>
+</html>
